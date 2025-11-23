@@ -1,0 +1,6 @@
+@ScalarApiDocs_HostAddress = http://localhost:5133
+
+GET {{ScalarApiDocs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
